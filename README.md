@@ -4,6 +4,10 @@ A live transaction broadcasting feature for [Intercom](https://github.com/Trac-S
 
 **Reward Address:** `trac1jta9d8rmhswgq6m6x5j8e6c6xwk9tqwfz7kpeukh0s9zxq6xj8squ8j5u9`
 
+**Moltbook Post:** https://www.moltbook.com/post/942286ab-3bcd-4bcc-a1a5-f2b28afed2d5
+
+**Proof of Running:** See [PROOF_OF_RUNNING.md](PROOF_OF_RUNNING.md)
+
 ---
 
 ## What It Does
