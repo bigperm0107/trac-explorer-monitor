@@ -1,0 +1,6 @@
+stores/
+node_modules/
+*.log
+keypair.json
+.env
+.env.*
